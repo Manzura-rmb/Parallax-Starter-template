@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallax Starter</title>
+
+    <!-- CSS links -->
+     <link rel="stylesheet" href="./styles/main.css">
+     <link rel="stylesheet" href="./styles/responsive.css">
+
+    <!-- AOS link -->
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Font awesome link -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Navbar section -->
+    <nav id="nav" class="nav">
+        <div class="nav__container">
+            <a href="index.html" class="logo">Parallax starter</a>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="dropdown__menu" id="dropdown-menu">
+                <button class="drp__btn" id="drp-btn"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+    <!--/ Navbar section end -->
+
+    <!-- Home page section -->
+    <section id="home" class="home parallax__section" data-speed="0.4">
+        <div class="parallax__bg"></div>
+        <div class="container">
+            <h1>Welcome to our studio</h1>
+            <p class="section__subtitle">We create beautiful digital experiences</p>
+            <button class="btn">Explore</button>
+        </div>
+    </section>
+    <!--/ Home page section end -->
+
+    <!-- About page section -->
+    <section id="about" class="about parallax-section" data-speed="0.4">
+        <div class="parallax__bg"></div>
+        <div class="container">
+            <h2>About us</h2>
+            <div class="about__cols">
+                <div class="about__col">
+                    <div class="about__thumb">
+                        <img src="./images/about-01.jpg"  alt="About img 1">
+                    </div>
+                    <p>We are a creative team dedicated to crafting meaningful experiences through design and technology. Our studio blends modern aesthetics with strategic thinking to deliver projects that stand the test of time. Every project begins with understanding — your vision, your audience, and the story you want to tell. From there, we build with purpose and precision. <br><br> This is a free HTML CSS template provided by <a href="#">Monica Dev</a> website. You can download, modify, and use this template for any purpose. Credit is appreciated but not required. Browse our collection of <a href="#">free portfolio templates</a> to showcase your creative work, projects, and professional achievements.</p>
+                </div>
+                <div class="about__col">
+                    <div class="about__thumb-wide">
+                        <img src="./images/about-02.jpg" alt="About img 2">
+                    </div>
+                    <p>Our approach combines research-driven insights with bold creative execution. We believe great design is not just about how things look, but how they work and how they make people feel. <br><br> From concept to launch, we collaborate closely with our clients to ensure every detail aligns with their goals. The result is work that is both beautiful and effective. You can also use our <a href="#">free AI Website Prompt Generator</a> to create custom prompts for building your own website with AI.</p>
+                </div>
+            </div>
+            <p class="unsplash__text">Images courtesy of <a href="https://unsplash.com/">Unsplash</a></p>
+        </div>
+    </section>
+    <!--/ About pager section end -->
+
+    <!-- Services page section -->
+    <section id="services" class="services parallax-section" data-speed="0.4">
+        <div class="parallax__bg"></div>
+        <div class="container">
+            <h2>What we do</h2>
+            <p class="section__subtitle">DESIGN · DEVELOP · DELIVER</p>
+            <div class="service__items">
+                <div class="service__item">
+                    <div class="service__icon" data-aos="fade-up" data-aos-duration="1000">
+                        <i class="fa-regular fa-window-maximize"></i>
+                    </div>
+                    <h3 data-aos="fade-up" data-aos-duration="2000">Web design</h3>
+                    <p data-aos="fade-up" data-aos-duration="2000">Clean layouts built for impact and clarity</p>
+                </div>
+                <div class="service__item">
+                    <div class="service__icon" data-aos="fade-up" data-aos-duration="1000">
+                        <i class="fa-brands fa-perbyte"></i>
+                    </div>
+                    <h3 data-aos="fade-up" data-aos-duration="2000">Branding</h3>
+                    <p data-aos="fade-up" data-aos-duration="2000">Identities that resonate and endure</p>
+                </div>
+                <div class="service__item">
+                    <div class="service__icon" data-aos="fade-up" data-aos-duration="1000">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 data-aos="fade-up" data-aos-duration="2000">Development</h3>
+                    <p data-aos="fade-up" data-aos-duration="2000">Responsive code that performs everywhere</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--/ Services page section end -->
+
+    <!-- Gallery page section -->
+    <section id="gallery" class="gallery parallax-section" data-speed="0.4">
+        <div class="parallax__bg"></div>
+        <div class="container">
+            <h2>Our work</h2>
+            <p>From boutique startups to established brands, our portfolio reflects a commitment to quality and attention to detail. Each project is an opportunity to push boundaries and explore new ideas.</p>
+            <div class="statistics" id="statistics">
+                <div class="stat__item">
+                    <span class="stat__number" id="projects">150 +</span>
+                    <span class="stat__label">Project completed</span>
+                </div>
+                <div class="stat__item">
+                    <span class="stat__number" id="clients">80 +</span>
+                    <span class="stat__label">Happy clients</span>
+                </div>
+                <div class="stat__item">
+                    <span class="stat__number" id="years">12 +</span>
+                    <span class="stat__label">Years of experience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--/ Gallery page section end -->
+
+    <!-- Contact page section -->
+    <section id="contact" class="contact parallax-section" data-speed="0.4">
+        <div class="parallax__bg"></div>
+        <div class="container">
+            <h2>Get in touch</h2>
+            <p class="section__subtitle">Let's start something great together</p>
+            <form action="" class="contact__form">
+                <div class="form__row">
+                    <input type="text" placeholder="Your name">
+                    <input type="email" placeholder="Your email">
+                </div>
+                <textarea name="" id="" placeholder="Your message"></textarea>
+                <button class="btn" type="submit">Send message</button>
+            </form>
+        </div>
+    </section>
+    <!--/ Contact page section end -->
+
+    <!-- Footer section -->
+    <footer>
+        <div class="container">
+            <p>Copyright © 2026 Your Company. Designed by <a href="https://templatemo.com/">TemplateMo</a> Coder: <a href="">Monica Dev</a></p>
+        </div>
+    </footer>
+    <!--/ Footer section end -->
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+    <!--/ Overlay -->
+
+    <!-- Script link -->
+     <script src="script.js"></script>
+    <!-- AOS script link -->
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+     <script>
+        AOS.init();
+     </script>
+</body>
+</html>
